@@ -13,14 +13,10 @@ at Birmingham Conservatoire in the UK.
 -   [Build System](wiki/Build-System "wiki/Build-System")
 -   [Contributing Documentation](wiki/Contributing-Documentation "wiki/Contributing-Ddocumentation")
 
-## SVN repository
+## Git repository
 
-The Integra project is on SourceForge at
-[http://sourceforge.net/projects/integralive](http://sourceforge.net/projects/integralive "http://sourceforge.net/projects/integralive")
-
-To check out a working copy of the framework from svn:
-
-    svn co https://integralive.svn.sourceforge.net/svnroot/integralive integralive
+Integra Live is hosted on GitHub at:
+[https://github.com/BirminghamConservatoire/IntegraLive](https://github.com/BirminghamConservatoire/IntegraLive "https://github.com/BirminghamConservatoire/IntegraLive")
 
 ## Bugs and feature requests
 
