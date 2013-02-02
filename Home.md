@@ -8,15 +8,10 @@ at Birmingham Conservatoire in the UK.
 
 ## Wiki pages
 
--   [Licensing
-    Information](wiki/licensing-information "wiki/licensing-information")
--   [Coding
-    Guidelines](/../../bin/doku.php?id=coding_guidelines "coding_guidelines")
--   [Build System](/../../bin/doku.php?id=build_system "build_system")
--   [Contributing
-    Documentation](/../../bin/doku.php?id=contributing_documentation "contributing_documentation")
--   [How to use this
-    Wiki!](/../../bin/doku.php?id=how_to_use_this_wiki "how_to_use_this_wiki")
+-   [Licensing Information](wiki/licensing-information "wiki/licensing-information")
+-   [Coding Guidelines](wiki/Coding-Guidelines "wiki/Coding-Guidelines")
+-   [Build System](wiki/Build-System "wiki/Build-System")
+-   [Contributing Documentation](wiki/Contributing-Documentation "wiki/Contributing-Ddocumentation")
 
 ## SVN repository
 
