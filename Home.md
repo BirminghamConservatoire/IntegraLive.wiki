@@ -9,7 +9,7 @@ at Birmingham Conservatoire in the UK.
 ## Wiki pages
 
 -   [Licensing
-    Information](licensing_information "licensing_information")
+    Information](wiki/licensing-information "wiki/licensing-information")
 -   [Coding
     Guidelines](/../../bin/doku.php?id=coding_guidelines "coding_guidelines")
 -   [Build System](/../../bin/doku.php?id=build_system "build_system")
