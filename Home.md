@@ -1,4 +1,4 @@
-# Welcome to the Integra wiki!
+# Welcome to the Integra Live wiki!
 
 This site is a development portal for [Integra
 Live](http://www.integralive.org "http://www.integralive.org"), a
@@ -21,10 +21,8 @@ Integra Live is hosted on GitHub at:
 ## Bugs and feature requests
 
 To request a new feature or file a bug request, please visit our
-[feedback
-forum](http://integralive.uservoice.com "http://integralive.uservoice.com")
+[user forum](http://integralive.org/forum "http://integralive.org/forum")
 
 ## Contribute
 
-If you wish to contribute to the project please [contact
-us](http://www.integralive.org/contact-us/ "http://www.integralive.org/contact-us/").
+If you wish to contribute to the project please [contact us](http://www.integralive.org/contact-us/ "http://www.integralive.org/contact-us/").
