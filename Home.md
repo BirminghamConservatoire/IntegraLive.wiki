@@ -1,4 +1,4 @@
-# Welcome to the Integra wiki!
+# Welcome to the Integra Live wiki!
 
 This site is a development portal for [Integra
 Live](http://www.integralive.org "http://www.integralive.org"), a
@@ -13,22 +13,16 @@ at Birmingham Conservatoire in the UK.
 -   [Build System](wiki/Build-System "wiki/Build-System")
 -   [Contributing Documentation](wiki/Contributing-Documentation "wiki/Contributing-Ddocumentation")
 
-## SVN repository
+## Git repository
 
-The Integra project is on SourceForge at
-[http://sourceforge.net/projects/integralive](http://sourceforge.net/projects/integralive "http://sourceforge.net/projects/integralive")
-
-To check out a working copy of the framework from svn:
-
-    svn co https://integralive.svn.sourceforge.net/svnroot/integralive integralive
+Integra Live is hosted on GitHub at:
+[https://github.com/BirminghamConservatoire/IntegraLive](https://github.com/BirminghamConservatoire/IntegraLive "https://github.com/BirminghamConservatoire/IntegraLive")
 
 ## Bugs and feature requests
 
 To request a new feature or file a bug request, please visit our
-[feedback
-forum](http://integralive.uservoice.com "http://integralive.uservoice.com")
+[user forum](http://integralive.org/forum "http://integralive.org/forum")
 
 ## Contribute
 
-If you wish to contribute to the project please [contact
-us](http://www.integralive.org/contact-us/ "http://www.integralive.org/contact-us/").
+If you wish to contribute to the project please [contact us](http://www.integralive.org/contact-us/ "http://www.integralive.org/contact-us/").
