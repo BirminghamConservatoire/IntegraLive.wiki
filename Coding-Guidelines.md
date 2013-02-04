@@ -7,9 +7,9 @@ contributors.
 ## Common Guidelines
 
 -   All code should be
-    [documented](/../../bin/doku.php?id=coding_guidelines#documenting_code "coding_guidelines")
+    [documented](wiki/coding-guidelines#documenting-code "coding_guidelines")
 -   Inline documentation is favoured over 'external'
-    [documentation](/../../bin/doku.php?id=coding_guidelines#documenting_code "coding_guidelines")
+    [documentation](wiki/coding-guidelines#documenting-code "coding_guidelines")
 -   Each 'trunk' directory should contain a brief README explaining what
     is in the trunk
 -   All code should be clean and readable
@@ -206,7 +206,7 @@ Example of assertion with failsafe mechanism:
     with **lowercase** filenames using a **-** character to seperate
     words, e.g. **tap-delay.pd**
 
-# Documenting code
+# Documenting code {#documenting-code}
 
 *All code should be documented*. Even simple algorithms should include
 comments to help contributors learn and understand how the system is
