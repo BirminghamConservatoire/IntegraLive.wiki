@@ -7,9 +7,9 @@ contributors.
 ## Common Guidelines
 
 -   All code should be
-    [documented](wiki/coding-guidelines#documenting-code "coding_guidelines")
+    [documented](#documenting-code)
 -   Inline documentation is favoured over 'external'
-    [documentation](wiki/coding-guidelines#documenting-code "coding_guidelines")
+    [documentation](#documenting-code)
 -   Each 'trunk' directory should contain a brief README explaining what
     is in the trunk
 -   All code should be clean and readable
@@ -206,7 +206,7 @@ Example of assertion with failsafe mechanism:
     with **lowercase** filenames using a **-** character to seperate
     words, e.g. **tap-delay.pd**
 
-# Documenting code {#documenting-code}
+# Documenting code <a id="documenting-code"/>
 
 *All code should be documented*. Even simple algorithms should include
 comments to help contributors learn and understand how the system is
