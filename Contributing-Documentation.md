@@ -40,8 +40,7 @@ along with the [Marked](http://markedapp.com/ "http://markedapp.com/")
 preview tool to write your docs.
 
 Documentation intended for the website should be added to the project
-[svn
-repository](http://sourceforge.net/scm/?type=svn&group_id=187146 "http://sourceforge.net/scm/?type=svn&group_id=187146")
+[repository](https://github.com/BirminghamConservatoire/IntegraLive "hhttps://github.com/BirminghamConservatoire/IntegraLive")
 under documentation/trunk and can then be included in the
 [Software/tutorials](http://www.integralive.org/tutorials/module-development/ "http://www.integralive.org/tutorials/module-development/")
 section on the website.
