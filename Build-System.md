@@ -210,7 +210,7 @@ Copy in the following text.
 
 Type **ctrl-x** to save the file.
 
-## Build The Application {#build-the-application}
+## Build The Application <a id="build-the-application"/>
 
 To build Integra Live navigate to IntegraLive/autobuild/macos, and type **make release**:
 
