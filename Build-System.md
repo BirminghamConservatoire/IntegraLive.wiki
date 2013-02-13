@@ -81,9 +81,6 @@ Built installers should be located in an output directory called
 -   Install pandoc
     [http://johnmacfarlane.net/pandoc/installing.html](http://johnmacfarlane.net/pandoc/installing.html "http://johnmacfarlane.net/pandoc/installing.html").
     When prompted by the installer, be sure to allow pandoc to be added to the PATH environment variable
--   Install python
-    [http://www.python.org/getit/](http://www.python.org/getit/ "http://www.python.org/getit/").
-    Manually create an entry in your system PATH variable for python's executable
 
 -   Download source tree from Git
     [https://github.com/BirminghamConservatoire/IntegraLive](https://github.com/BirminghamConservatoire/IntegraLive "https://github.com/BirminghamConservatoire/IntegraLive")
