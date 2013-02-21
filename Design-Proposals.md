@@ -1,1 +1,1 @@
-[Embedded Interfaces](Embedded-Interfaces "Embedded-Interfaces")
+[Embedded Interfaces](Design-Proposals/Embedded-Interfaces "Design-Proposals/Embedded-Interfaces")
