@@ -11,7 +11,8 @@ at Birmingham Conservatoire in the UK.
 -   [Licensing Information](wiki/licensing-information "wiki/licensing-information")
 -   [Coding Guidelines](wiki/Coding-Guidelines "wiki/Coding-Guidelines")
 -   [Build System](wiki/Build-System "wiki/Build-System")
--   [Contributing Documentation](wiki/Contributing-Documentation "wiki/Contributing-Ddocumentation")
+-   [Contributing Documentation](wiki/Contributing-Documentation "wiki/Contributing-Documentation")
+-   [Design Proposals](wiki/Design-Proposals "wiki/Design-Proposals")
 
 ## Git repository
 
