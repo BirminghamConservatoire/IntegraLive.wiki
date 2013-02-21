@@ -1,2 +1,1 @@
-
-[Embedded Interfaces](wiki/Embedded-Interfaces "wiki/Embedded-Interfaces")
+[Embedded Interfaces](Embedded-Interfaces "Embedded-Interfaces")
