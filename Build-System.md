@@ -86,7 +86,7 @@ Built installers should be located in an output directory called
     [https://github.com/BirminghamConservatoire/IntegraLive](https://github.com/BirminghamConservatoire/IntegraLive "https://github.com/BirminghamConservatoire/IntegraLive")
 
 -   Download and extract 'libIntegra\_dependencies.zip' directory from [http://IntegraLive.org/incoming/](http://IntegraLive.org/incoming/ "http://IntegraLive.org/incoming/")
-    *External Dependencies should be located with same parent directory as source tree for example c:\\IntegraLive (source tree) and c:\\libIntegra\_dependencies (dependencies)*
+    *External Dependencies should be located next to libintegra directory for example c:\\IntegraLive.git\\trunk\\libIntegra\_dependencies*
 
 -   Download PD-extended. We're currently using the latest build which is at [http://autobuild.puredata.info/auto-build/latest/Pd-0.43.4-extended-windowsxp-i386.zip](http://autobuild.puredata.info/auto-build/latest/Pd-0.43.4-extended-windowsxp-i386.zip "http://autobuild.puredata.info/auto-build/latest/Pd-0.43.4-extended-windowsxp-i386.zip").
     unzip into IntegraLiveuild\\Debug\\host and
