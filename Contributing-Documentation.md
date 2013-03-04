@@ -63,6 +63,8 @@ A good guide to written style can be found
 
 Example:
 
+> #### Frequency
+>
 > Set the cutoff frequency in Hertz (Hz) of the low-pass filter
 >
 > This setting also controls the centre frequency of the resonant peak. Further information about resonant filters can be found in [this Wikipedia entry](http://en.wikipedia.org/wiki/Audio_filter)
