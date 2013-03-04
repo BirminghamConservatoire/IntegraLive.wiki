@@ -47,3 +47,27 @@ section on the website.
 
 A good guide to written style can be found
 [here](http://www.cs.uky.edu/~raphael/writing.html "http://www.cs.uky.edu/~raphael/writing.html").
+
+## Module Documentation Guidelines
+
+   * Favour simple non-technical language, e.g. use "level" instead of "amplitude"
+   * Keep documentation as short as possible
+   * Be consistent
+   * Phrase module descriptions as actions describing what the user uses the module for, e.g. "Granulate the audio input with a resonance applied to grains"
+   * Phrase endpoint descriptions as actions describing what the user uses the endpoint for, e.g. "Set the level of the fourth partial"
+   * No full stop the end of sentences
+   * Always spell units out in full with abbreviated units in parentheses, e.g. Hertz (Hz)
+   * Use hyphenated names for filters, e.g. low-pass, high-pass
+   * Start sentences with a verb, active voice, e.g. "Set", "Display", "Control", "Alter" 
+   * Start descriptions with a simple single sentence. Any further details should be given after an empty line
+
+Example:
+
+> Set the cutoff frequency in Hertz (Hz) of the low-pass filter
+>
+> This setting also controls the centre frequency of the resonant peak. Further information about resonant filters can be found in [this Wikipedia entry](http://en.wikipedia.org/wiki/Audio_filter)
+
+
+
+
+
