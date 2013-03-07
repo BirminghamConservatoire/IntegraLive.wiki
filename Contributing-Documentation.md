@@ -24,7 +24,7 @@ application for Mac.
 -   include images to illustrate key points
 -   any Integra-specific terminology should be written *in italics* by
     placing a single asterisk either side of the text \*like this\*.
-    Examples: *arrange view*, *module*, *project*
+    Examples: *Arrange View*, *Module*, *Project*
 -   any Integra-specific names should be written **in bold** by placing
     a double asterisk either side of the text. Examples: **TapDelay1**,
     **delayTime**
