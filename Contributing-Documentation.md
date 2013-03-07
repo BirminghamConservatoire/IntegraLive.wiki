@@ -22,8 +22,8 @@ application for Mac.
     formatted using [Markdown
     syntax](http://daringfireball.net/projects/markdown/syntax "http://daringfireball.net/projects/markdown/syntax")
 -   include images to illustrate key points
--   any Integra-specific terminology should be capitalised Like This.
-    Examples: Arrange View, Module, Project
+-   names of views and other UI elements should be capitalised as they are in the GUI. Examples Info view, Arrange view, Module view
+-   Other Integra-specific terms should be written in italics. Examples: *edit mode*, *module*, *block*, *track*
 -   any Integra-specific names should be written **in bold** by placing
     a double asterisk either side of the text. Examples: **TapDelay1**,
     **delayTime**
