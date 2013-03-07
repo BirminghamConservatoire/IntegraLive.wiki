@@ -22,9 +22,8 @@ application for Mac.
     formatted using [Markdown
     syntax](http://daringfireball.net/projects/markdown/syntax "http://daringfireball.net/projects/markdown/syntax")
 -   include images to illustrate key points
--   any Integra-specific terminology should be written *in italics* by
-    placing a single asterisk either side of the text \*like this\*.
-    Examples: *Arrange View*, *Module*, *Project*
+-   any Integra-specific terminology should be capitalised Like This.
+    Examples: Arrange View, Module, Project
 -   any Integra-specific names should be written **in bold** by placing
     a double asterisk either side of the text. Examples: **TapDelay1**,
     **delayTime**
