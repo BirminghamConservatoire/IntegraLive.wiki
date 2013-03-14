@@ -24,8 +24,6 @@ Here is how the output directory should be structured:
 -   **GUI/** *this is where the user interface should be compiled to, as a 'signed application with captive runtime'. In addition it should contain the following directories:*
     -   **BlockLibrary/** *copied from
         modules/trunk/XML/collections/blocks*
-    -   **ModuleControlLayouts/** *copied from
-        modules/trunk/XML/layouts*
 
 -   **server/** *the following files should either be compiled or copied into this location:*
     -   **IntegraServer** executable
@@ -33,6 +31,8 @@ Here is how the output directory should be structured:
     -   **bridge library(s)** *osc bridge, dummy bridge*
     -   **CollectionSchema.xsd** *copied from
         libIntegra/data/CollectionSchema.xsd*
+    -   **id2guid.csv** *copied from
+        libIntegra/data/id2guid.csv*
     -   3rd party runtime dependencies (for libxmlrpc, libxml, pthread, zlib, iconv)
 
 -   **documentation/** *this is where all documentation should be placed*
@@ -48,13 +48,13 @@ Integra Live should be deployed by means of OS-specific installers. Each OS-spec
 -   Creating startup shortcuts in the normal manner for the OS being targeted.
 
 Built installers should be located in an output directory called
-**install/**, underneath the **IntegraLive** directory. This directory is not to be added to SVN, as it is an output of the build process.
+**install/**, underneath the **IntegraLive** directory. This directory is not to be added to the repositary, as it is an output of the build process.
 
 # Versioning
 
 -   We have one version number that is applied across everything. This consists of <major version\>.<minor version\>.<fix version\>.<build number\>
 -   <fix version\> may increment up to 2 digits. This is a user-facing version, so anything more than .99 is too much
--   This number would be applied to the GUI, the complete application (installer), libIntegra, and the module library
+-   This number applies to the GUI, the complete application (installer), and libIntegra.  Modules do not have version numbers - future versions of integra should be able to load all legacy modules.
 -   For a given Integra Live version, we specify dependency versions in terms of \>=, e.g. Integra Live requires liblo \>= 0.26
 
 ## How the version number is applied to built components
@@ -64,10 +64,8 @@ Built installers should be located in an output directory called
 -   A copy of the base version number with build number
     (X.X.XX.XXXX) is stored in a text file called FULLVERSION, also located at the root of the repository.
 
--   A copy of the version number is also stored in the file
+-   The build systems for each platform should automatically copy these version numbers into the file
     GUI/src/IntegraLive-app.xml
-
--   The automated build system will update the file FULLVERSION, and the copy in IntegraLive-app.xml
 
 -   The build systems for Windows and OS-X will each take responsibility for copying these version numbers into all built components and OS-specific installers.
 
@@ -75,18 +73,29 @@ Built installers should be located in an output directory called
 
 ## Setting up a windows development machine
 
+### Things to install
+
 -   Install Visual Studio 2010
 -   Install the Wix Toolset v3.5
--   Install Flash Builder 4.6
+-   Install Flash Builder 4.7
 -   Install pandoc
     [http://johnmacfarlane.net/pandoc/installing.html](http://johnmacfarlane.net/pandoc/installing.html "http://johnmacfarlane.net/pandoc/installing.html").
     When prompted by the installer, be sure to allow pandoc to be added to the PATH environment variable
+-   Install Java
+
+### Environment Variables
+
+-   AIR_SDK_PATH should point to the installed air SDK, EG C:\Program Files\Adobe\Adobe Flash Builder 4.7\sdks\4.6.0.  Note - this path must not be enclosed in quotation marks!
+-   FLEX_SDK_PATH should point to the installed flex SDK, EG C:\Program Files\Adobe\Adobe Flash Builder 4.7\sdks\4.6.0.  Note - this path must not be enclosed in quotation marks!
+-   JRE/BIN should be in the PATH variable
+
+### Source Code
 
 -   Download source tree from Git
     [https://github.com/BirminghamConservatoire/IntegraLive](https://github.com/BirminghamConservatoire/IntegraLive "https://github.com/BirminghamConservatoire/IntegraLive")
 
 -   Download and extract 'libIntegra\_dependencies.zip' directory from [http://IntegraLive.org/incoming/](http://IntegraLive.org/incoming/ "http://IntegraLive.org/incoming/")
-    *External Dependencies should be located next to libintegra directory for example c:\\IntegraLive.git\\trunk\\libIntegra\_dependencies*
+    *External Dependencies should be located next to libintegra directory for example c:\\IntegraLive.git\\libIntegra\_dependencies*
 
 -   Download PD-extended. We're currently using the latest build which is at [http://autobuild.puredata.info/auto-build/latest/Pd-0.43.4-extended-windowsxp-i386.zip](http://autobuild.puredata.info/auto-build/latest/Pd-0.43.4-extended-windowsxp-i386.zip "http://autobuild.puredata.info/auto-build/latest/Pd-0.43.4-extended-windowsxp-i386.zip").
     unzip into IntegraLiveuild\\Debug\\host and
@@ -105,23 +114,17 @@ Built installers should be located in an output directory called
 
 ### Building
 
-#### Building the GUI
-
--   In Flash Builder and choose Project → Export Release Build.
--   Set “Export to Folder” to <svnroot\>/build/Debug/
--   Set “Base Filename” to 'GUI'
--   Set “Export As” to signed application with captive runtime.
--   The wizard will require you to create a digital certificate, which you can store anywhere on your machine for later use.
--   Repeat this process, this time with “Export to Folder” set to
-    <svnroot\>/build/Release/
-
-#### Building the backend
-
--   To build all C components (libIntegra, integra server and bridge dlls), and to recreate the built directory structure described above, open IntegraBackend.sln in Visual Studio and hit build. If you set the configuration to Release Build, a windows-specific installer should also be created.
+-   To build the entire system (c components libIntegra, integra server and bridge dlls + gui), and to recreate the built directory structure described above, open IntegraBackend.sln in Visual Studio and hit build. If you set the configuration to Release Build, a windows-specific installer should also be created.
 
 ### Debugging
 
--   To debug the GUI, just start a debug session in Flash Builder. It should automatically startup the debug version of the backend to test against.
+#### Debugging the GUI in flash builder
+
+-   Choose import -> Flash Builder -> Flash Builder project.  Locate the GUI folder to import the project into the package explorer.
+-   In the project's properties, choose Flex Build Path -> Library Path and set the output folder to **IntegraLive**/build/Debug/gui-debug
+-    You should now be able to start a debug session in Flash Builder.  It should automatically startup the debug version of the backend to test against.
+
+#### Debugging the Backend
 
 -   To debug the backend, either start a debug session of the GUI in Flash Builder, or simply execute a built version of the GUI from build/debug/GUI. Then in Visual Studio choose Debug → Attach to Process and select the integra server process, to attach Visual Studio's debugger to integra server.
     -   Note that this technique will not allow debugging of the
