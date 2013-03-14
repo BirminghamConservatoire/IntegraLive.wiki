@@ -108,7 +108,7 @@ Built installers should be located in an output directory called
     Extract the contents to replace the contents of the existing
     mediasettings directories under IntegraLiveuild\\Debug\\host\\extra and IntegraLiveuild\\Release\\host\\extra and
 
--   Open Flash Builder, choose File → Import → Flash Builder → Flash Builder Project → Project Folder and choose the directory GUI/trunk.
+-   Open Flash Builder, choose File → Import → Flash Builder → Flash Builder Project → Project Folder and choose the directory **IntegraLive**/gui.
 
 ## Using a windows development machine
 
@@ -120,7 +120,6 @@ Built installers should be located in an output directory called
 
 #### Debugging the GUI in flash builder
 
--   Choose import -> Flash Builder -> Flash Builder project.  Locate the GUI folder to import the project into the package explorer.
 -   In the project's properties, choose Flex Build Path -> Library Path and set the output folder to **IntegraLive**/build/Debug/gui-debug
 -    You should now be able to start a debug session in Flash Builder.  It should automatically startup the debug version of the backend to test against.
 
