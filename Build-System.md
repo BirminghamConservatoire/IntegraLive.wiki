@@ -118,12 +118,12 @@ Built installers should be located in an output directory called
 
 ### Debugging
 
-#### Debugging the GUI in flash builder
+#### Debugging the GUI in Flash Builder
 
 -   In the project's properties, choose Flex Build Path -> Library Path and set the output folder to **IntegraLive**/build/Debug/gui-debug
 -    You should now be able to start a debug session in Flash Builder.  It should automatically startup the debug version of the backend to test against.
 
-#### Debugging the Backend
+#### Debugging the Backend in Visual Studio
 
 -   To debug the backend, either start a debug session of the GUI in Flash Builder, or simply execute a built version of the GUI from build/debug/GUI. Then in Visual Studio choose Debug → Attach to Process and select the integra server process, to attach Visual Studio's debugger to integra server.
     -   Note that this technique will not allow debugging of the
