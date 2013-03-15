@@ -36,8 +36,6 @@ Another solution: include install/uninstall operations in the undo stack, so if 
 	
 We need to decide whether these new bits of functionality should be added to the module library, or accomplished via a new 'module manager' view.  And in either case, we need to settle on the specifics of how they will work
 	
+## Other functionality
 
-	
-Other functionality
-
-	Tags in module library.  Multiselect list of 20 or so most popular tags at top of list, filter modules by selected tags
+Tags in module library.  Multiselect list of 20 or so most popular tags at top of list, filter modules by selected tags
