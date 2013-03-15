@@ -38,4 +38,4 @@ We need to decide whether these new bits of functionality should be added to the
 	
 ## Other functionality
 
-Tags in module library.  Multiselect list of 20 or so most popular tags at top of list, filter modules by selected tags
+* Tags in module library.  Multiselect list of 20 or so most popular tags at top of list, filter modules by selected tags
