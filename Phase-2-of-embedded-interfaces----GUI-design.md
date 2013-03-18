@@ -14,33 +14,56 @@ The purpose of this document is to identify what already know, and what we still
 
 * Use info view to display module type, author and creation date for accordion content
 
-* Eventually we should add keyboard navigation + enter for instantiation, and double-click for instantiation.
-
 * Initially the existing item renderer will be used, Jamie to create mockup for new visual appearance of Module Library item renderer.  Same new renderer would then be used for block library.
 
-# Other tasks users will need to be able to do:
+* Tags in module library.  Eventually we want a multiselect list of 20 or so most popular tags at top of list, and we would filter modules by selected tags.
 
-## Upgrading modules from older to newer versions 
-(or, potentially, downgrading from newer to older versions, or sidegrading between divergent versions of a similar age!)
+* Eventually we should add keyboard navigation + enter for instantiation, and double-click for instantiation.
 
-Do we want to allow per-module or per-container upgrading?  Or would we only allow the upgrading of all modules of a certain type?
-			
-The former is more powerful, but the gui for it would have to be more complicated.
 
-## Installing and uninstalling 3rd party modules / bundles of 3rd party modules.  
-		
-Maybe we could make module creator export native installers for windows / osx packages.  
+# 'Module Manager' dialog
 
-Another option would be to put the functionality to install/uninstall into IntegraLive itself
+This will be a new popup dialog, accessible via View menu and Ctrl+4
 
-There's an issue with uninstall vs undo.  What happens if the user creates an instance of a 3rd party module, deletes the instance, uninstalls the module, and then presses 'undo'?
-		
-One solution: force the user close the app or revert to empty new project when installing/uninstalling 3rd party modules.  
+It will contain the following 3 tabs:
 
-Another solution: include install/uninstall operations in the undo stack, so if you uninstall a module, and then hit 'undo' it is reinstalled
-	
-We need to decide whether these new bits of functionality should be added to the module library, or accomplished via a new 'module manager' view.  And in either case, we need to settle on the specifics of how they will work
-	
-## Other functionality
+## Upgrade Tab
 
-* Tags in module library.  Multiselect list of 20 or so most popular tags at top of list, filter modules by selected tags
+* Contains a multi-selection list of all modules for which non-default instances exist.  Initially all items selected.  
+
+* Contains an 'upgrade' button, which upgrades all selected items.
+
+When no non-default instances exist, the upgrade tab should display a string stating that all modules are up to date.
+
+When a project s opened which contains non-default modules, the module manager should be opened automatically, with the upgrade tab displayed. 
+
+For each module, info view should display a summary of changes between versions.
+
+## Manage Tab
+
+* Contains a single selection list of all modules for which more than one version exists, and at least one instance exists in the project
+
+* Contains a second list, in which all available version are displayed, for the selected module in the first list
+
+* Contains a 'switch versions' button, with which the user can switch all instances of the module selected in the first list, with the version selected in the second list
+
+For each available module to switch to in second list, info view should display a summary of changes between versions.
+
+## Install / Uninstall Tab
+
+* Contains a list of all 3rd party modules, a list of all Embedded modules that are not available as system or 3rd party modules
+
+* Drag from 3rd party module list to a trash can icon to uninstall (would have a 'confirm' prompt, and would delete any instances)
+
+* Alternatively, select 3rd party modules and drag to trash can to uninstall
+
+* Drag from embedded module list to 3rd party module list to install embedded
+
+* Alternatively, have a 'install embedded modules' button to install embedded
+
+* Also contains an 'install from disk' button to install 3rd party .im or bundle from file
+
+* Also, add a 'install modules' command to file menu to duplicate this functionality
+
+Note: installing and uninstalling 3rd party modules should be undo-able.
+
