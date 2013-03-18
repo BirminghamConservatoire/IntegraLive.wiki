@@ -16,6 +16,8 @@ The purpose of this document is to identify what already know, and what we still
 
 * Eventually we should add keyboard navigation + enter for instantiation, and double-click for instantiation.
 
+* Initially the existing item renderer will be used, Jamie to create mockup for new visual appearance of Module Library item renderer.  Same new renderer would then be used for block library.
+
 # Other tasks users will need to be able to do:
 
 ## Upgrading modules from older to newer versions 
