@@ -2,16 +2,19 @@ The purpose of this document is to identify what already know, and what we still
 
 # How should module library handle multiple modules of same origin?
 
-* Display a 'default' module in library, with a popup menu button, allowing other versions of the module to be dragged
+* Convert module library to an Accordion Control.  Accordion headings the are 'default' modules when multiple versions are available, and accordian content is an indented sub-list of all available versions.  A sub-region of each accordian header should be used to open the accordion group, so that it's possible to drag a header directly without opening.
 
-* In popup, display modules sorted by type ( system then 3rd party then embedded ), with modification timestamp as secondary sort key
+* Accordion content to be sorted by type ( system then 3rd party then embedded ), with modification timestamp as secondary sort key
 	
 * Treat first module in sorted list as 'default' module
 
-* Incorporate module type into module name, in popup menu EG [flanger (system), flanger (3rd party)]
+* Incorporate module type into module name, in popup menu EG [flanger (system), flanger (3rd party)].  Use variable height item rendered to ensure enough space.
 
 * Employ different coloured tints to distinguish between system, 3rd party or embedded
 
+* Use info view to display module type, author and creation date for accordion content
+
+* Eventually we should add keyboard navigation + enter for instantiation, and double-click for instantiation.
 
 # Other tasks users will need to be able to do:
 
