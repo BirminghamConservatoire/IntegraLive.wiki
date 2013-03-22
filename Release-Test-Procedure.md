@@ -16,3 +16,6 @@ From a fresh installation of Integra Live:
 10. Block Library.  Instantiate all blocks in the system block library.  Add a user block to the block library, instantiate it, then remove it.
 11. Info view.  Make sure it generally works, edit an info.
 12. By now you have probably tested most context menu commands, but for completeness, go through each view that has a context menu, and if there's any command you haven't tried yet, try it.  These are the views that currently have context menus: Arrange View, Scripting View, Block Library, Live View, Module Graph, Module Properties, Timeline.
+
+
+Once the release has been uploaded, it should be downloaded and installed to test that the upload was successful and the file is not corrupted.
