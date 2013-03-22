@@ -14,4 +14,4 @@ From a fresh installation of Integra Live:
 8. File IO.  Save and open a project.  Export and reimport a track.  Export and reimport a block.  Export and reimport a module.  
 9. Block Library.  Instantiate all blocks in the system block library.  Add a user block to the block library, instantiate it, then remove it.
 10. Info view.  Make sure it generally works, edit an info.
-11.By now you have probably tested most context menu commands, but for completeness, go through each view that has a context menu, and if there's any command you haven't tried yet, try it.  These are the views that currently have context menus: Arrange View, Scripting View, Block Library, Live View, Module Graph, Module Properties, Timeline.
+11. By now you have probably tested most context menu commands, but for completeness, go through each view that has a context menu, and if there's any command you haven't tried yet, try it.  These are the views that currently have context menus: Arrange View, Scripting View, Block Library, Live View, Module Graph, Module Properties, Timeline.
