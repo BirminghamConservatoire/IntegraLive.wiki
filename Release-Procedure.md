@@ -57,9 +57,8 @@ The software should then be announced in the following places:
 
 The announcement text should take the form:
 
->Hi folks,
->
->I am delighted to announce the latest release of Integra Live — an interactive audio application for musicians and music education
+
+>We are delighted to announce the latest release of Integra Live — an interactive audio application for musicians and music education
 >
 >Integra Live supports Mac OS X 10.6 or later and Windows XP or later. It can be downloaded from the Integra Live website:
 >
