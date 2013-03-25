@@ -1,10 +1,10 @@
-The purpose of this document is to identify a bare minimum of testing steps which should be performed on any release candidate, before it is released.  
+The purpose of this document is to identify the steps we should perform each time we make a public release of Integra Live
+
+## Testing Procedure
 
 These steps should be performed from scratch on every new release candidate, even if there have only been trivial changes from a previous release candidate.
 
 From a fresh installation of Integra Live:
-
-## Testing Procedure
 
 1. Ensure that the version number in the about box is correct
 2. Test every menu command on the system menu
@@ -83,4 +83,3 @@ The announcement text should take the form:
 >    Follow us on Twitter: @integralive
 >    Like us on Facebook:  http://www.facebook.com/integra.live
 >    Post on our forum: http://integralive.org/forum
-
