@@ -47,6 +47,8 @@ For each module, info view should display a summary of changes between versions.
 
 * Contains a 'switch versions' button, with which the user can switch all instances of the module selected in the first list, with the version selected in the second list
 
+* Also allows user to drag from second list to first list, as alternative way of switching versions
+
 For each available module to switch to in second list, info view should display a summary of changes between versions.
 
 ## Install / Uninstall Tab
