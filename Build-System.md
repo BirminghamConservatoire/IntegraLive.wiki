@@ -98,8 +98,8 @@ Built installers should be located in an output directory called
     *External Dependencies should be located next to libintegra directory for example c:\\IntegraLive.git\\libIntegra\_dependencies*
 
 -   Download PD-extended. We're currently using the latest build which is at [http://autobuild.puredata.info/auto-build/latest/Pd-0.43.4-extended-windowsxp-i386.zip](http://autobuild.puredata.info/auto-build/latest/Pd-0.43.4-extended-windowsxp-i386.zip "http://autobuild.puredata.info/auto-build/latest/Pd-0.43.4-extended-windowsxp-i386.zip").
-    unzip into IntegraLiveuild\\Debug\\host and
-    IntegraLiveuild\\Release\\host
+    unzip into IntegraLive\\build\\Debug\\host and
+    IntegraLive\\build\\Release\\host
 
 (so that pd directories 'bin', 'doc' etc are directly underneath 'host')
 
