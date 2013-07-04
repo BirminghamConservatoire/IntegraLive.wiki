@@ -109,7 +109,7 @@ Built installers should be located in an output directory called
 
 ### Building
 
--   To build the entire system (c components libIntegra, integra server and bridge dlls + gui), and to recreate the built directory structure described above, open IntegraBackend.sln in Visual Studio and hit build. If you set the configuration to Release Build, a windows-specific installer should also be created.
+-   To build the entire system (c components libIntegra, integra server and bridge dlls + gui), and to recreate the built directory structure described above, open IntegraBackend.sln in Visual Studio and hit build. If you set the configuration to Release Build, a windows-specific installer will also be created.
 
 ### Debugging
 
