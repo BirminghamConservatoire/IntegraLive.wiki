@@ -18,8 +18,6 @@ Here is how the output directory should be structured:
     -   **extra/**
         -   **Integra\_Host.pd** *copied from
             host/Pd/Integra\_Host.pd*
-        -   **integra/**
-            -   *modules should be copied here from modules\\**
 
 -   **GUI/** *this is where the user interface should be compiled to, as a 'signed application with captive runtime'. In addition it should contain the following directories:*
     -   **BlockLibrary/** *copied from
