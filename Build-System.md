@@ -97,16 +97,11 @@ Built installers should be located in an output directory called
 -   Download and extract 'libIntegra\_dependencies.zip' directory from [http://IntegraLive.org/incoming/](http://IntegraLive.org/incoming/ "http://IntegraLive.org/incoming/")
     *External Dependencies should be located next to libintegra directory for example c:\\IntegraLive.git\\libIntegra\_dependencies*
 
--   Download PD-extended. We're currently using the latest build which is at [http://autobuild.puredata.info/auto-build/latest/Pd-0.43.4-extended-windowsxp-i386.zip](http://autobuild.puredata.info/auto-build/latest/Pd-0.43.4-extended-windowsxp-i386.zip "http://autobuild.puredata.info/auto-build/latest/Pd-0.43.4-extended-windowsxp-i386.zip").
+-   Download PD-extended. We're currently using the latest build which is at [http://autobuild.puredata.info/auto-build/latest/Pd-0.44.0-extended-windowsxp-i386.zip](http://autobuild.puredata.info/auto-build/latest/Pd-0.44.0-extended-windowsxp-i386.zip "http://autobuild.puredata.info/auto-build/latest/Pd-0.44.0-extended-windowsxp-i386.zip").
     unzip into IntegraLive\\build\\Debug\\host and
     IntegraLive\\build\\Release\\host
 
 (so that pd directories 'bin', 'doc' etc are directly underneath 'host')
-
--   Download our own build of the latest development version of the mediasettings external, from
-    [http://IntegraLive.org/incoming/mediasettings.zip](http://IntegraLive.org/incoming/mediasettings.zip "http://IntegraLive.org/incoming/mediasettings.zip").
-    Extract the contents to replace the contents of the existing
-    mediasettings directories under IntegraLiveuild\\Debug\\host\\extra and IntegraLiveuild\\Release\\host\\extra and
 
 -   Open Flash Builder, choose File → Import → Flash Builder → Flash Builder Project → Project Folder and choose the directory **IntegraLive**/gui.
 
