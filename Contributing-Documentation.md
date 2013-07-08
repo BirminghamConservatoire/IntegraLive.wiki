@@ -47,7 +47,7 @@ section on the website.
 A good guide to written style can be found
 [here](http://www.cs.uky.edu/~raphael/writing.html "http://www.cs.uky.edu/~raphael/writing.html").
 
-## Module Documentation Guidelines
+## <a id="module_documentation_guidelines"></a>Module Documentation Guidelines
 
    * Favour simple non-technical language, e.g. use "level" instead of "amplitude"
    * Keep documentation as short as possible
@@ -67,7 +67,6 @@ Example:
 > Set the cutoff frequency in Hertz (Hz) of the low-pass filter
 >
 > This setting also controls the centre frequency of the resonant peak. Further information about resonant filters can be found in [this Wikipedia entry](http://en.wikipedia.org/wiki/Audio_filter)
-
 
 
 
