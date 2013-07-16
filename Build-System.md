@@ -162,6 +162,7 @@ Now create a file called **Make.config**
 
 And in the text editor, copy and paste the following text, replacing **flex\_sdk\_4** with the name of your Flex SDK folder if necessary:
 
+    SVNROOT=../..
     FLEX_SDK_PATH=/Library/Frameworks/flex_sdk_4
     AIR_SDK_PATH=$(FLEX_SDK_PATH)
 
