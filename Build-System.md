@@ -206,7 +206,7 @@ Type **ctrl-x** to save the file.
 
 To build Integra Live navigate to IntegraLive/autobuild/macos, and type **make release**:
 
-    cd <path>/<to>/IntegraLive/autobuild/macos
+    cd <path>/<to>/IntegraLive/autobuild
     make release
 
 This should create a directory called Integra\\ Live.app. You can now run the application by typing:
