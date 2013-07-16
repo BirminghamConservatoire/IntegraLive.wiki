@@ -194,7 +194,7 @@ To generate the libIntegra platform-specific configuration, navigate to integrat
 To add the global build configuration settings, navigate to
 IntegraLive/autobuild/macos and create a new Make.config:
 
-    cd <path>/<to>/IntegraLive/autobuild/macos
+    cd <path>/<to>/IntegraLive/autobuild
     nano Make.config
 
 Copy in the following text. 
