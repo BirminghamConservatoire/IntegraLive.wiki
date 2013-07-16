@@ -169,6 +169,7 @@ And in the text editor, copy and paste the following text, replacing **flex\_sdk
 Now save the file, by typing ctrl-x, and type:
 
     make app-config.xml
+    make IntegraLive-app.xml
 
 This should generate a file called **app-config.xml**.
 
