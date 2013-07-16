@@ -15,27 +15,27 @@ The structure should be located in an output directory called
 Here is how the output directory should be structured:
 
 -   **host/** *this is a renamed 'PD extended' directory, and should contain the normal entire directory within a PD extended distribution. In addition it should contain the following files:*
-    -   **extra/**
-        -   **Integra\_Host.pd** *copied from
-            host/Pd/Integra\_Host.pd*
+	-   **extra/**
+		-   **Integra\_Host.pd** *copied from
+			host/Pd/Integra\_Host.pd*
 
 -   **GUI/** *this is where the user interface should be compiled to, as a 'signed application with captive runtime'. In addition it should contain the following directories:*
-    -   **BlockLibrary/** *copied from
-        modules/trunk/XML/collections/blocks*
+	-   **BlockLibrary/** *copied from
+		modules/trunk/XML/collections/blocks*
 
 -   **server/** *the following files should either be compiled or copied into this location:*
-    -   **IntegraServer** executable
-    -   **libIntegra** library
-    -   **bridge library(s)** *osc bridge, dummy bridge*
-    -   **CollectionSchema.xsd** *copied from
-        libIntegra/data/CollectionSchema.xsd*
-    -   **id2guid.csv** *copied from
-        libIntegra/data/id2guid.csv*
-    -   3rd party runtime dependencies (for libxmlrpc, libxml, pthread, zlib, iconv)
+	-   **IntegraServer** executable
+	-   **libIntegra** library
+	-   **bridge library(s)** *osc bridge, dummy bridge*
+	-   **CollectionSchema.xsd** *copied from
+		libIntegra/data/CollectionSchema.xsd*
+	-   **id2guid.csv** *copied from
+		libIntegra/data/id2guid.csv*
+	-   3rd party runtime dependencies (for libxmlrpc, libxml, pthread, zlib, iconv)
 
 -   **documentation/** *this is where all documentation should be placed*
-    -   **html/** *markdown files should be compiled here from documentation/trunk/markdown, retaining same directory structure*
-    -   **page-images/** *image files should be copied here from documentation/trunk/page-images*
+	-   **html/** *markdown files should be compiled here from documentation/trunk/markdown, retaining same directory structure*
+	-   **page-images/** *image files should be copied here from documentation/trunk/page-images*
 
 # Installer
 
@@ -60,10 +60,10 @@ Built installers should be located in an output directory called
 -   The base version number (X.X.XX) is stored in a text file called BASEVERSION, located at the root of the repository.
 
 -   A copy of the base version number with build number
-    (X.X.XX.XXXX) is stored in a text file called FULLVERSION, also located at the root of the repository.
+	(X.X.XX.XXXX) is stored in a text file called FULLVERSION, also located at the root of the repository.
 
 -   The build systems for each platform should automatically copy these version numbers into the file
-    GUI/src/IntegraLive-app.xml
+	GUI/src/IntegraLive-app.xml
 
 -   The build systems for Windows and OS-X will each take responsibility for copying these version numbers into all built components and OS-specific installers.
 
@@ -77,8 +77,8 @@ Built installers should be located in an output directory called
 -   Install the Wix Toolset v3.5
 -   Install Flash Builder 4.7
 -   Install pandoc
-    [http://johnmacfarlane.net/pandoc/installing.html](http://johnmacfarlane.net/pandoc/installing.html "http://johnmacfarlane.net/pandoc/installing.html").
-    When prompted by the installer, be sure to allow pandoc to be added to the PATH environment variable
+	[http://johnmacfarlane.net/pandoc/installing.html](http://johnmacfarlane.net/pandoc/installing.html "http://johnmacfarlane.net/pandoc/installing.html").
+	When prompted by the installer, be sure to allow pandoc to be added to the PATH environment variable
 -   Install Java
 
 ### Environment Variables
@@ -90,14 +90,14 @@ Built installers should be located in an output directory called
 ### Source Code
 
 -   Download source tree from Git
-    [https://github.com/BirminghamConservatoire/IntegraLive](https://github.com/BirminghamConservatoire/IntegraLive "https://github.com/BirminghamConservatoire/IntegraLive")
+	[https://github.com/BirminghamConservatoire/IntegraLive](https://github.com/BirminghamConservatoire/IntegraLive "https://github.com/BirminghamConservatoire/IntegraLive")
 
 -   Download and extract 'libIntegra\_dependencies.zip' directory from [http://IntegraLive.org/incoming/](http://IntegraLive.org/incoming/ "http://IntegraLive.org/incoming/")
-    *External Dependencies should be located next to libintegra directory for example c:\\IntegraLive.git\\libIntegra\_dependencies*
+	*External Dependencies should be located next to libintegra directory for example c:\\IntegraLive.git\\libIntegra\_dependencies*
 
 -   Download PD-extended. We're currently using the latest build which is at [http://autobuild.puredata.info/auto-build/latest/Pd-0.44.0-extended-windowsxp-i386.zip](http://autobuild.puredata.info/auto-build/latest/Pd-0.44.0-extended-windowsxp-i386.zip "http://autobuild.puredata.info/auto-build/latest/Pd-0.44.0-extended-windowsxp-i386.zip").
-    unzip into IntegraLive\\build\\Debug\\host and
-    IntegraLive\\build\\Release\\host
+	unzip into IntegraLive\\build\\Debug\\host and
+	IntegraLive\\build\\Release\\host
 
 (so that pd directories 'bin', 'doc' etc are directly underneath 'host')
 
@@ -119,8 +119,8 @@ Built installers should be located in an output directory called
 #### Debugging the Backend in Visual Studio
 
 -   To debug the backend, either start a debug session of the GUI in Flash Builder, or simply execute a built version of the GUI from build/debug/GUI. Then in Visual Studio choose Debug → Attach to Process and select the integra server process, to attach Visual Studio's debugger to integra server.
-    -   Note that this technique will not allow debugging of the
-        backend's startup process, as it will have already started up by the time the debugger is attached! In order to debug the backend's startup process, simply start the backend in Visual Studio's debugger. Ensure that all necessary command-line parameters are provided.
+	-   Note that this technique will not allow debugging of the
+		backend's startup process, as it will have already started up by the time the debugger is attached! In order to debug the backend's startup process, simply start the backend in Visual Studio's debugger. Ensure that all necessary command-line parameters are provided.
 
 # Building on Mac OS
 
@@ -142,7 +142,7 @@ Create a folder called IntegraLive.
 Open a Terminal, change directory to IntegraLive and then type the following:
 
 		cd IntegraLive
-    git clone https://github.com/BirminghamConservatoire/IntegraLive.git
+	git clone https://github.com/BirminghamConservatoire/IntegraLive.git
 
 This may take a few minutes. At the end of your process, you should end up with a directory called IntegraLive containing a clone of the IntegraLive repository.
 
@@ -154,22 +154,22 @@ Most of Integra Live's build system is common to all platforms, but some configu
 
 Change directory to the GUI folder within the IntegraLive tree, from the terminal:
 
-    cd <path>/<to>/IntegraLive/GUI/src
+	cd <path>/<to>/IntegraLive/GUI/src
 
 Now create a file called **Make.config**
 
-    nano Make.config
+	nano Make.config
 
 And in the text editor, copy and paste the following text, replacing **flex\_sdk\_4** with the name of your Flex SDK folder if necessary:
 
-    SVNROOT=../..
-    FLEX_SDK_PATH=/Library/Frameworks/flex_sdk_4
-    AIR_SDK_PATH=$(FLEX_SDK_PATH)
+	SVNROOT=../..
+	FLEX_SDK_PATH=/Library/Frameworks/flex_sdk_4
+	AIR_SDK_PATH=$(FLEX_SDK_PATH)
 
 Now save the file, by typing ctrl-x, and type:
 
-    make app-config.xml
-    make IntegraLive-app.xml
+	make app-config.xml
+	make IntegraLive-app.xml
 
 This should generate a file called **app-config.xml**.
 
@@ -178,50 +178,50 @@ This should generate a file called **app-config.xml**.
 Configuring libIntegra requires **autotools**. If you are running Xcode 4.3 or later on 10.7 or later, you will need to install it. The easiest way is to use Homebrew.
 
 -   Install Homebrew:
-    [https://github.com/mxcl/homebrew/wiki/installation](https://github.com/mxcl/homebrew/wiki/installation "https://github.com/mxcl/homebrew/wiki/installation")
+	[https://github.com/mxcl/homebrew/wiki/installation](https://github.com/mxcl/homebrew/wiki/installation "https://github.com/mxcl/homebrew/wiki/installation")
 
 Type the following:
 
-    brew install autoconf automake libtool
+	brew install autoconf automake libtool
 
 To generate the libIntegra platform-specific configuration, navigate to integrative/library/trunk and run the autogen.sh script.
 
-    cd <path>/<to>/IntegraLive/libIntegra
-    sh autogen.sh
+	cd <path>/<to>/IntegraLive/libIntegra
+	sh autogen.sh
 
 ### Global Build Configuration
 
 To add the global build configuration settings, navigate to
-IntegraLive/autobuild/macos and create a new Make.config:
+IntegraLive/autobuild and create a new Make.config:
 
-    cd <path>/<to>/IntegraLive/autobuild
-    nano Make.config
+	cd <path>/<to>/IntegraLive/autobuild
+	nano Make.config
 
 Copy in the following text. 
 
-    PD_BASE_URL=http://autobuild.puredata.info/auto-build/latest
-    PD_VERSION_NAME=Pd-0.43.1-extended-macosx105-i386
-    XMLRPCDIR=./libIntegra-dependencies-OSX
+	PD_BASE_URL=http://autobuild.puredata.info/auto-build/latest
+	PD_VERSION_NAME=Pd-0.43.1-extended-macosx105-i386
+	XMLRPCDIR=./libIntegra-dependencies-OSX
 
 Type **ctrl-x** to save the file.
 
 ## Build The Application <a id="build-the-application"/>
 
-To build Integra Live navigate to IntegraLive/autobuild/macos, and type **make release**:
+To build Integra Live navigate to IntegraLive/autobuild, and type **make release**:
 
-    cd <path>/<to>/IntegraLive/autobuild
-    make release
+	cd <path>/<to>/IntegraLive/autobuild
+	make release
 
 This should create a directory called Integra\\ Live.app. You can now run the application by typing:
 
-    open Integra\ Live.app
+	open Integra\ Live.app
 
 ### Making A Debug Build
 
 To make a build with debugging symbols included in the binary files, and assertions enabled, use **make debug** instead of **make release**. **make clean** will remove all existing build files and build from scratch.
 
-    make clean
-    make debug
+	make clean
+	make debug
 
 ## Running under the debugger
 
@@ -230,28 +230,28 @@ The most straightforward way to debug Unix applications is using the gdb command
 
 To debug Integra Live, the 'backend' (server and host), and GUI must be started separately. To prevent the GUI from opening the backend automatically, first edit the GUI config file
 
-    cd <path>/<to>/IntegraLive/GUI/trunk/src/assets
-    nano IntegraLiveConfig.xml
+	cd <path>/<to>/IntegraLive/GUI/trunk/src/assets
+	nano IntegraLiveConfig.xml
 
 Comment out the line that contains the Mac server command by inserting <!-- and --\>.
 
-    <!-- <serverpath>server/bin/integra_server</serverpath> -->
+	<!-- <serverpath>server/bin/integra_server</serverpath> -->
 
 Now save the file by typing ctrl-x, and rebuild Integra Live as shown [here](#build-the-application).
 
 To start the backend under the debugger:
 
-    cd Integra\ Live.app/Contents/Resources/server/bin
-    gdb --args integra_server -bridge=../lib/integra/integra_osc_bridge.so -xmlrpc_server_port=8000 -osc_server_port=8001 -osc_client_port=8002 -osc_client_url=127.0.0.1 -iid_paths=../share/libintegra/interfaces/ -host=../../host/bin/pd -hostargs Integra_Host.pd
+	cd Integra\ Live.app/Contents/Resources/server/bin
+	gdb --args integra_server -bridge=../lib/integra/integra_osc_bridge.so -xmlrpc_server_port=8000 -osc_server_port=8001 -osc_client_port=8002 -osc_client_url=127.0.0.1 -iid_paths=../share/libintegra/interfaces/ -host=../../host/bin/pd -hostargs Integra_Host.pd
 
 The debugger should open and you can add a breakpoint e.g.
 
-    break server.c:100
+	break server.c:100
 
 And start the backend by typing “r”.
 
 To run the GUI, open another Terminal, and navigate to the GUI
 executable:
 
-    cd <path>/<to>/IntegraLive/autobuild/macos/Integra\ Live.app/Contents/MacOS
-    ./Integra\ Live
+	cd <path>/<to>/IntegraLive/autobuild/Integra\ Live.app/Contents/MacOS
+	./Integra\ Live
