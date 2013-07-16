@@ -199,6 +199,7 @@ Copy in the following text.
 
     PD_BASE_URL=http://autobuild.puredata.info/auto-build/latest
     PD_VERSION_NAME=Pd-0.43.1-extended-macosx105-i386
+    XMLRPCDIR=./libIntegra-dependencies-OSX
 
 Type **ctrl-x** to save the file.
 
