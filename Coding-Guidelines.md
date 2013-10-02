@@ -253,11 +253,11 @@ Workflow:
 ## Git commits
 
 - Each commit should relate to a self-contained piece of work, normally this should be tied to an issue on the project tracker
-- Commit messages should be written in the [imperative mood](http://en.wikipedia.org/wiki/Imperative_mood), if possible referencing the issue they relate to. The general form is:
+- Commit messages should be written in the [imperative mood](http://en.wikipedia.org/wiki/Imperative_mood), if possible referencing the issue they relate to. The general form for the message summary should be:
 
 `<action taken>. <closes | fixes> #<issue number>`
 
-And then use the next line if you want to give more detail about `<action taken>`
+Additional lines can be used if you want to give more detail about `<action taken>`
 
 For example:
 
