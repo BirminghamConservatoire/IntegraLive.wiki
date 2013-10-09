@@ -14,20 +14,20 @@ If the issue is a bug then:
 
 > Steps to reproduce:
 >
-> - <description of step 1>
-> - <description of step 2>
-> - <etc...>
+> - `description of step 1`
+> - `description of step 2`
+> - `etc...`
 >
 > Expected behaviour:
 >
-> - <description of expected behaviour>
+> - `description of expected behaviour`
 >
 > Actual behaviour:
 >
-> - <description of actual behaviour>
+> - `description of actual behaviour`
 >
-> Integra Live version: <version number>
-> Platform: <Mac | Win>
+> Integra Live version: `version number`
+> Platform: `Mac | Win`
 
 ## Enhancements
 
@@ -36,7 +36,7 @@ If the issue is an enhancement (aka feature request) try to describe the enhance
 - The "enhancement" label should be selected
 - It is helpful to express enhancements as user stories:
 
-> As a <role> I want to <action> so that I can <result>
+> As a `role` I want to `action` so that I can `result`
 
 
 
