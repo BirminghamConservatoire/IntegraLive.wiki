@@ -12,6 +12,7 @@ at Birmingham Conservatoire in the UK.
 -   [Coding Guidelines](wiki/Coding-Guidelines "wiki/Coding-Guidelines")
 -   [Build System](wiki/Build-System "wiki/Build-System")
 -   [Contributing Documentation](wiki/Contributing-Documentation "wiki/Contributing-Documentation")
+-   [Using the Issue Tracker](wiki/Using-the-Issue-Tracker "wiki/Using-the-Issue-Tracker")
 -   [Design Proposals](wiki/Design-Proposals "wiki/Design-Proposals")
 
 ## Git repository
