@@ -14,7 +14,7 @@ From a fresh installation of Integra Live:
 6. Live View: editing module attributes in live view
 7. Scripting.  Create and execute a script, make sure you can read & write module attributes
 8. Routing.  Create, edit and delete a route a) between module attributes b) control something by midi 
-9. File IO.  Create a project, connect some modules, save and open the project.  Export and reimport a track.  Export and reimport a block.  Export and reimport a module.
+9. File IO.  Create a project, connect some modules, save and open the project.  Export and reimport a track.  Export and reimport a block.  Export and reimport a module. Open saved project by double-clicking the file icon.
 9. Interoperability. Save a project on Mac, open it on Windows. Save a project on Windows, open it on Mac.  
 10. Block Library.  Instantiate all blocks in the system block library.  Add a user block to the block library, instantiate it, then remove it.
 11. Info view.  Make sure it generally works, edit an info.
