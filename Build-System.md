@@ -62,7 +62,8 @@ Integra Live should be deployed by means of OS-specific installers. Each OS-spec
 
 The IntegraLive repository contains two submodules: libpd and libsndfile.  To download these submodules, use the git command "git submodule update --init --recursive"
 
--   Open Flash Builder, choose File → Import → Flash Builder → Flash Builder Project → Project Folder and choose the directory **IntegraLive**/gui.  
+### Flash Builder Workspace
+-   Open Flash Builder, choose File → Import → Flash Builder → Flash Builder Project → Project Folder and choose the directory **IntegraLive**/gui.  Repeat for Module Creator: **IntegraLive**/sdk/ModuleCreator
 
 ## Using a windows development machine
 
