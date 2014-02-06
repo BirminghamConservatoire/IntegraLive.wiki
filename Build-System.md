@@ -2,40 +2,9 @@
 
 # Notes
 
--   We need to have a simple build system that is easy to maintain
+-   We need to have a simple build system that is easy to maintain.
 
-# Directory Structure of Built Components
-
-Both the Mac and Windows build systems should build or copy all
-components and dependencies into a similar directory structure. This structure can then be used for testing and debugging, on development machines. It is also an exact copy of the structure which will be used by the platform-specific installers for deployment as an installed application.
-
-The structure should be located in an output directory called
-**build/**, underneath the **IntegraLive** directory. This directory is not to be added to our repository, as it is an output of the build process.
-
-Here is how the output directory should be structured:
-
--   **host/** *this is a renamed 'PD extended' directory, and should contain the normal entire directory within a PD extended distribution. In addition it should contain the following files:*
-	-   **extra/**
-		-   **Integra\_Host.pd** *copied from
-			host/Pd/Integra\_Host.pd*
-
--   **GUI/** *this is where the user interface should be compiled to, as a 'signed application with captive runtime'. In addition it should contain the following directories:*
-	-   **BlockLibrary/** *copied from
-		modules/trunk/XML/collections/blocks*
-
--   **server/** *the following files should either be compiled or copied into this location:*
-	-   **IntegraServer** executable
-	-   **libIntegra** library
-	-   **bridge library(s)** *osc bridge, dummy bridge*
-	-   **CollectionSchema.xsd** *copied from
-		libIntegra/data/CollectionSchema.xsd*
-	-   **id2guid.csv** *copied from
-		libIntegra/data/id2guid.csv*
-	-   3rd party runtime dependencies (for libxmlrpc, libxml, pthread, zlib, iconv)
-
--   **documentation/** *this is where all documentation should be placed*
-	-   **html/** *markdown files should be compiled here from documentation/trunk/markdown, retaining same directory structure*
-	-   **page-images/** *image files should be copied here from documentation/trunk/page-images*
+-   The build system needs to allow us to build just libIntegra, libIntegra and Integra Server, or the entirety of Integra Live
 
 # Installer
 
@@ -44,9 +13,6 @@ Integra Live should be deployed by means of OS-specific installers. Each OS-spec
 -   Copying the entire directory structure created under **build/** (as described above) into the target destination
 -   Associating the file extensions .ixd, .tixd, .bixd and .mixd with the application, and with the Integra Live document icon.
 -   Creating startup shortcuts in the normal manner for the OS being targeted.
-
-Built installers should be located in an output directory called
-**install/**, underneath the **IntegraLive** directory. This directory is not to be added to the repositary, as it is an output of the build process.
 
 # Versioning
 
@@ -62,10 +28,9 @@ Built installers should be located in an output directory called
 -   A copy of the base version number with build number
 	(X.X.XX.XXXX) is stored in a text file called FULLVERSION, also located at the root of the repository.
 
--   The build systems for each platform should automatically copy these version numbers into the file
-	GUI/src/IntegraLive-app.xml
+-   The build systems for each platform automatically copy these version numbers into the files GUI/src/IntegraLive-app.xml and sdk/ModuleCreator/src/ModuleCreator-app.xml
 
--   The build systems for Windows and OS-X will each take responsibility for copying these version numbers into all built components and OS-specific installers.
+-   The build systems for Windows and OS-X each take responsibility for copying these version numbers into all built components and OS-specific installers.
 
 # Building in Windows
 
@@ -80,34 +45,30 @@ Built installers should be located in an output directory called
 	[http://johnmacfarlane.net/pandoc/installing.html](http://johnmacfarlane.net/pandoc/installing.html "http://johnmacfarlane.net/pandoc/installing.html").
 	When prompted by the installer, be sure to allow pandoc to be added to the PATH environment variable
 -   Install Java
+-   Install mingw
 
 ### Environment Variables
 
 -   AIR_SDK_PATH should point to the installed air SDK, EG C:\Program Files\Adobe\Adobe Flash Builder 4.7\sdks\4.6.0.  Note - this path must not be enclosed in quotation marks!
 -   FLEX_SDK_PATH should point to the installed flex SDK, EG C:\Program Files\Adobe\Adobe Flash Builder 4.7\sdks\4.6.0.  Note - this path must not be enclosed in quotation marks!
 -   JRE/BIN should be in the PATH variable
+-   msys/1.0/bin/ should be in the PATH variable
+-   MinGW/bin/ should be in the PATH variable
 
 ### Source Code
 
 -   Download source tree from Git
 	[https://github.com/BirminghamConservatoire/IntegraLive](https://github.com/BirminghamConservatoire/IntegraLive "https://github.com/BirminghamConservatoire/IntegraLive")
 
--   Download and extract 'libIntegra\_dependencies.zip' directory from [http://IntegraLive.org/incoming/](http://IntegraLive.org/incoming/ "http://IntegraLive.org/incoming/")
-	*External Dependencies should be located next to libintegra directory for example c:\\IntegraLive.git\\libIntegra\_dependencies*
+The IntegraLive repository contains two submodules: libpd and libsndfile.  To download these submodules, use the git command "git submodule update --init --recursive"
 
--   Download PD-extended. We're currently using the latest build which is at [http://autobuild.puredata.info/auto-build/latest/Pd-0.44.0-extended-windowsxp-i386.zip](http://autobuild.puredata.info/auto-build/latest/Pd-0.44.0-extended-windowsxp-i386.zip "http://autobuild.puredata.info/auto-build/latest/Pd-0.44.0-extended-windowsxp-i386.zip").
-	unzip into IntegraLive\\build\\Debug\\host and
-	IntegraLive\\build\\Release\\host
-
-(so that pd directories 'bin', 'doc' etc are directly underneath 'host')
-
--   Open Flash Builder, choose File → Import → Flash Builder → Flash Builder Project → Project Folder and choose the directory **IntegraLive**/gui.
+-   Open Flash Builder, choose File → Import → Flash Builder → Flash Builder Project → Project Folder and choose the directory **IntegraLive**/gui.  
 
 ## Using a windows development machine
 
 ### Building
 
--   To build the entire system (c components libIntegra, integra server and bridge dlls + gui), and to recreate the built directory structure described above, open IntegraBackend.sln in Visual Studio and hit build. If you set the configuration to Release Build, a windows-specific installer will also be created.
+-   To build the entire system (c components libIntegra, integra server and bridge dlls + gui), and to recreate the built directory structure described above, open IntegraLive.sln in Visual Studio and hit build. If you set the configuration to Release Build, a windows-specific installer will also be created.
 
 ### Debugging
 
@@ -119,8 +80,7 @@ Built installers should be located in an output directory called
 #### Debugging the Backend in Visual Studio
 
 -   To debug the backend, either start a debug session of the GUI in Flash Builder, or simply execute a built version of the GUI from build/debug/GUI. Then in Visual Studio choose Debug → Attach to Process and select the integra server process, to attach Visual Studio's debugger to integra server.
-	-   Note that this technique will not allow debugging of the
-		backend's startup process, as it will have already started up by the time the debugger is attached! In order to debug the backend's startup process, simply start the backend in Visual Studio's debugger. Ensure that all necessary command-line parameters are provided.
+-   Note that this technique will not allow debugging of the backend's startup process, as it will have already started up by the time the debugger is attached! In order to debug the backend's startup process, simply start the backend in Visual Studio's debugger. Ensure that all necessary command-line parameters are provided.
 
 # Building on Mac OS
 
