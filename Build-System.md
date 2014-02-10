@@ -62,9 +62,9 @@ Integra Live should be deployed by means of OS-specific installers. Each OS-spec
 
 The IntegraLive repository contains two submodules: libpd and libsndfile.  To download these submodules, use the git command "git submodule update --init --recursive"
 
-### ASIO sdk
+### ASIO SDK
 
-The ASIO sdk is needed by portaudio in order provide low-latency audio I/O in windows.  The ASIO sdk is published by Steinberg, who do not permit the redistribution of it's source code.  So you need to create a Steinberg Developer account, download it separately [http://www.steinberg.net/nc/en/company/developer/sdk_download_portal.html](their site), and extract it to [IntegraLive.git]/libIntegra/externals/portaudio/src/hostapi/asio/ASIOSDK.
+The ASIO SDK is needed by portaudio in order provide low-latency audio I/O in windows.  The ASIO SDK is published by Steinberg, who do not permit the redistribution of its source code.  So you need to create a Steinberg developer account, download it from [http://www.steinberg.net/nc/en/company/developer/sdk_download_portal.html](their site), and extract it to [IntegraLive.git]/libIntegra/externals/portaudio/src/hostapi/asio/ASIOSDK.
 
 ### Flash Builder Workspace
 -   Open Flash Builder, choose File → Import → Flash Builder → Flash Builder Project → Project Folder and choose the directory **IntegraLive**/gui.  Repeat for Module Creator: **IntegraLive**/sdk/ModuleCreator
