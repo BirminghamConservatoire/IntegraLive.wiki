@@ -60,7 +60,7 @@ Integra Live should be deployed by means of OS-specific installers. Each OS-spec
 -   Download source tree from Git
 	[https://github.com/BirminghamConservatoire/IntegraLive](https://github.com/BirminghamConservatoire/IntegraLive "https://github.com/BirminghamConservatoire/IntegraLive")
 
-The IntegraLive repository contains two submodules: libpd and libsndfile.  To download these submodules, use the git command "git submodule update --init --recursive"
+The IntegraLive repository contains submodules: libpd, libsndfile, liblo.  To download these submodules, use the git command "git submodule update --init --recursive"
 
 ### ASIO SDK
 
