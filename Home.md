@@ -15,6 +15,8 @@ at Birmingham Conservatoire in the UK.
 -   [Using the Issue Tracker](wiki/Using-the-Issue-Tracker "wiki/Using-the-Issue-Tracker")
 -   [Design Proposals](wiki/Design-Proposals "wiki/Design-Proposals")
 -   [libIntegra API Documentation](http://birminghamconservatoire.github.io/IntegraLive/api-documentation)
+-   [GUI Documentation](http://birminghamconservatoire.github.io/IntegraLive/GUI-documentation/)
+
 
 ## Git repository
 
