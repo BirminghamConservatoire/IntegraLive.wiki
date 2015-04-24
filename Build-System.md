@@ -45,7 +45,8 @@ Integra Live should be deployed by means of OS-specific installers. Each OS-spec
 	[http://johnmacfarlane.net/pandoc/installing.html](http://johnmacfarlane.net/pandoc/installing.html "http://johnmacfarlane.net/pandoc/installing.html").
 	When prompted by the installer, be sure to allow pandoc to be added to the PATH environment variable
 -   Install Java
--   Install mingw
+-   Install mingw (including msys, gcc and pthreads)
+-   Patch MinGW/include/pthread.h following [https://github.com/libpd/libpd/issues/87](https://github.com/libpd/libpd/issues/87)
 
 ### Environment Variables
 
