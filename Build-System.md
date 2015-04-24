@@ -101,6 +101,8 @@ Download the Adobe Flex SDK from the following location and extract it to /Libra
 
 -   Adobe Flex: [http://www.adobe.com/devnet/flex/flex-sdk-download.html](http://www.adobe.com/devnet/flex/flex-sdk-download.html "http://www.adobe.com/devnet/flex/flex-sdk-download.html")
 
+Additionally, a small hack needs to made to Adobe Flex to make it work with the latest Java: See: http://stackoverflow.com/a/13302428/172218
+
 ## Check Out Integra Git
 
 Create a folder called IntegraLive.
