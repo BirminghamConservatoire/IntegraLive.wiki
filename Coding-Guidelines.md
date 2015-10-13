@@ -240,14 +240,14 @@ ggeneral form:
 
 ## Git Workflow
 
-We follow the principles of the [Git branching model proposed by Vincent Driessen](http://nvie.com/posts/a-successful-git-branching-model/) with the exception that we don't currently use feature branches.
+We follow the principles of the [Git branching model proposed by Vincent Driessen](http://nvie.com/posts/a-successful-git-branching-model/). On Mac OS X this can easily be accomplished with the Git Tower client, which supports Git Flow actions through the Git-Flow toolbar button.
 
 Workflow:
 
-- All new feature development should take place in the "development" branch
+- All new feature development should take place in the "develop" branch
 - Once an upcoming release in the development branch is considered *feature complete*, a new (temporary) "release" branch should be created with the major / minor version number of the release, e.g. "release-1.6"
 - When the "release" branch code is ready for release it should be merged into the "master" branch with the commit tagged with the full version number e.g. 1.6.2.1543
-- If hotfixes are required for the currently released version, they should be made in the "release" branch and then merged into both the "master" and "development" branches. The merge commit in the "master" branch should be tagged with the new version and an update release should be deployed
+- If hotfixes are required for the currently released version, they should be made in the "release" branch and then merged into both the "master" and "develop" branches. The merge commit in the "master" branch should be tagged with the new version and an update release should be deployed
 - Once a new release is due to be made from the development branch the old "release" branch can be deleted and replaced with a new one, e.g. "release-1.7"
 
 ## Git commits
