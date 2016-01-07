@@ -202,8 +202,8 @@ Example of assertion with failsafe mechanism:
 -   Crossing patch cords should be avoided
 -   Segmented patch cords should be avoided unless they really do make
     the patch easier to read
--   Pd and Max module implementations should should be saved as files
-    with **lowercase** filenames using a **-** character to seperate
+-   Pd and Max module implementations should be saved as files
+    with **lowercase** filenames using a **-** character to separate
     words, e.g. **tap-delay.pd**
 
 # Documenting code <a id="documenting-code"/>
