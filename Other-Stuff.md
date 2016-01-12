@@ -1,6 +1,6 @@
 ## How to repair "corrupt" .integra files 
 
-These instructions are for Mac OS X and assume you have a clone of the IntegraLive repository available (develop branch).
+These instructions are for Mac OS X and assume you have a clone of the latest IntegraLive repository available (develop branch).
 
 - Open Terminal.app
 - Navigate to the directory where the .integra file is stored
