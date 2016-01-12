@@ -39,4 +39,13 @@ Track1: the following Connection targetPaths have no corresponding Block: ['Viol
 In this case, we can guess that `Block2` should be connected to BlockEnvelope2. So we search the IXD file for the Connection that has a `sourcePath` of `BlockEnvelope2` and a target of either `Violin` or `SoundfileLoop_____` and change the `targetPath` to `Block2.active`. By a process of elimination we can then update the Connection for `Foo` so that it has a `targetPath` of `SoundfileLoop____.active`.
 
 
+### Cleaning up
+
+Once the ixd has an attempted fix, it should be saved. Then the following:
+
+- Navigate to the parent of `integra_data` 
+- Type `zip -r integra_data <original name of file>.integra`
+- Test the repaired .integra file in Integra Live
+
+Check the project works correctly, specifically the affected Blocks. If not, re-try with different targetPath assignments.
 
