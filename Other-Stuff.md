@@ -6,7 +6,8 @@ These instructions are for Mac OS X and assume you have a clone of the IntegraLi
 - Navigate to the directory where the .integra file is stored
 - Unzip the file with the command `unzip <filename>.integra`. This should create a directory `integra_data`
 - Navigate inside the `integra_data` directory. There should be a file called `nodes.ixd`
-- Run the `check_ixd.py`script in the IntegraLive repository `utilities` directory i.e. `<path to IntegraLive>/utilities/check_ixd.py nodes.ixd`
+- Run the `check_ixd.py`script in the IntegraLive repository `utilities` directory i.e. type the following at the command prompt:
+`$ python <path to IntegraLive>/utilities/check_ixd.py nodes.ixd` 
 - This should generate a report on the content of the file
 
 If erroneous nodes are detected, these will provided as a list, showing the relative path to each node (i.e. <node name>.<endpoint name>).
