@@ -16,6 +16,7 @@ at Birmingham Conservatoire in the UK.
 -   [Design Proposals](wiki/Design-Proposals "wiki/Design-Proposals")
 -   [libIntegra API Documentation](http://birminghamconservatoire.github.io/IntegraLive/api-documentation)
 -   [GUI Documentation](http://birminghamconservatoire.github.io/IntegraLive/GUI-documentation/)
+-   [Other Stuff](wiki/Other-Stuff "wiki/Other-Stuff")
 
 
 ## Git repository
