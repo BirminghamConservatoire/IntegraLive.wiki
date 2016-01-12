@@ -44,8 +44,7 @@ In this case, we can guess that `Block2` should be connected to BlockEnvelope2. 
 Once the ixd has an attempted fix, it should be saved. Then the following:
 
 - Navigate to the parent of `integra_data` 
-- Type `zip -r integra_data <original name of file>.integra`
+- Type `zip -r <original name of file>.integra integra_data`
 - Test the repaired .integra file in Integra Live
 
 Check the project works correctly, specifically the affected Blocks. If not, re-try with different targetPath assignments.
-
