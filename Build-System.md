@@ -152,7 +152,7 @@ Type the following:
 
 	brew install autoconf automake libtool
 
-To generate the libIntegra platform-specific configuration, navigate to integrative/library/trunk and run the autogen.sh script.
+To generate the libIntegra platform-specific configuration, navigate to integralive/library/trunk and run the autogen.sh script.
 
 	cd <path>/<to>/IntegraLive/libIntegra
 	sh autogen.sh
