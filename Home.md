@@ -3,7 +3,7 @@
 This site is a development portal for [Integra
 Live](http://www.integralive.org "http://www.integralive.org"), a
 development project led by [Integra
-Lab](http://www.bcu.ac.uk/pme/conservatoire/research/integra-lab "http://www.bcu.ac.uk/pme/conservatoire/research/integra-lab")
+Lab](http://www.integra.io "http://www.integra.io")
 at Birmingham Conservatoire in the UK.
 
 ## Wiki pages
