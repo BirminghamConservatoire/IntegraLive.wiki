@@ -27,4 +27,4 @@ Integra Live is hosted on GitHub at:
 
 ## Contribute
 
-If you wish to contribute to the project please [contact us](mailto:jamie.bullock@bcu.ac.uk).
+If you wish to contribute to the project please [contact us](mailto:contact@integra.io).
