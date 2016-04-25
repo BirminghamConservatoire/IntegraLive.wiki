@@ -31,4 +31,4 @@ To request a new feature or file a bug request, please visit our
 
 ## Contribute
 
-If you wish to contribute to the project please [contact us](http://www.integralive.org/contact-us/ "http://www.integralive.org/contact-us/").
+If you wish to contribute to the project please [contact us](mailto:jamie.bullock@bcu.ac.uk).
