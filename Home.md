@@ -24,10 +24,6 @@ at Birmingham Conservatoire in the UK.
 Integra Live is hosted on GitHub at:
 [https://github.com/BirminghamConservatoire/IntegraLive](https://github.com/BirminghamConservatoire/IntegraLive "https://github.com/BirminghamConservatoire/IntegraLive")
 
-## Bugs and feature requests
-
-To request a new feature or file a bug request, please visit our
-[user forum](http://integralive.org/forum "http://integralive.org/forum")
 
 ## Contribute
 
