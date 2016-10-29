@@ -154,6 +154,17 @@ Where <developer ID> is the name of your developer ID stored in your Keychain e.
 
 Type **ctrl-x** to save the file.
 
+## Adding support for documentation generation
+
+In order to generate the Integra Live documentation, the ImageMagick and Pandoc tools are required.
+
+The easiest way to get these is to install Hombrew from [here](http://brew.sh)
+
+And then type:
+
+       brew install pandoc
+       brew install imagemagick
+
 ## Build The Application <a id="build-the-application"/>
 
 From the directory IntegraLive/IntegraLive/macosx, type:
