@@ -93,7 +93,7 @@ The ASIO SDK is needed by portaudio in order provide low-latency audio I/O in wi
 This tutorial assumes you have a basic knowledge of how to use the OS X GUI, and some experience using bash commands from the Terminal. For a good introduction to the command line see [this
 introduction](http://lifehacker.com/5633909/who-needs-a-mouse-learn-to-use-the-command-line-for-almost-anything "http://lifehacker.com/5633909/who-needs-a-mouse-learn-to-use-the-command-line-for-almost-anything").
 
-The [Xcode developer tools](https://developer.apple.com/technologies/tools/ "https://developer.apple.com/technologies/tools/") are also required. To confirm if these are on your machine open a Terminal and type **gcc**. If the terminal displays ”-bash: gcc: command not found”, you \*do not\* have developer tools, and need to install them before continuing.
+[Xcode](https://developer.apple.com/technologies/tools/ "https://developer.apple.com/technologies/tools/") is also required. Xcode can be installed from the Mac App Store.
 
 ## Download and Install Flex SDK
 
@@ -109,7 +109,7 @@ Create a folder called IntegraLive.
 
 Open a Terminal, change directory to IntegraLive and then type the following:
 
-		cd IntegraLive
+        cd IntegraLive
 	git clone https://github.com/BirminghamConservatoire/IntegraLive.git
 
 This may take a few minutes. At the end of your process, you should end up with a directory called IntegraLive containing a clone of the IntegraLive repository.
@@ -132,57 +132,43 @@ And in the text editor, copy and paste the following text, replacing **flex\_sdk
 
 	SVNROOT=../..
 	FLEX_SDK_PATH=/Library/Frameworks/flex_sdk_4
-	AIR_SDK_PATH=$(FLEX_SDK_PATH)
+	AIR_SDK_PATH=/Library/Frameworks/AIRSDK_Compiler
 
-Now save the file, by typing ctrl-x, and type:
 
-	make app-config.xml
-	make IntegraLive-app.xml
+### Application Build Configuration
 
-This should generate a file called **app-config.xml**.
+This step is not necessary if you want to build Integra Live for your own use, but if you wish to distribute it to others, it needs to be signed with a [valid Mac Developer ID](https://developer.apple.com/library/content/documentation/IDEs/Conceptual/AppDistributionGuide/DistributingApplicationsOutside/DistributingApplicationsOutside.html)
 
-### libIntegra Build Configuration
+To set this:
+      
+	cd IntegraLive/IntegraLive/macosx
+        nano Make.config
 
-Configuring libIntegra requires **autotools**. If you are running Xcode 4.3 or later on 10.7 or later, you will need to install it. The easiest way is to use Homebrew.
+And in the text editor, type the following:
 
--   Install Homebrew:
-	[https://github.com/mxcl/homebrew/wiki/installation](https://github.com/mxcl/homebrew/wiki/installation "https://github.com/mxcl/homebrew/wiki/installation")
+        CERTIFICATENAME="<developer ID>"
 
-Type the following:
+Where <developer ID> is the name of your developer ID stored in your Keychain e.g.
 
-	brew install autoconf automake libtool
-
-To generate the libIntegra platform-specific configuration, navigate to integralive/library/trunk and run the autogen.sh script.
-
-	cd <path>/<to>/IntegraLive/libIntegra
-	sh autogen.sh
-
-### Global Build Configuration
-
-To add the global build configuration settings, navigate to
-IntegraLive/autobuild and create a new Make.config:
-
-	cd <path>/<to>/IntegraLive/autobuild
-	nano Make.config
-
-Copy in the following text. 
-
-	PD_BASE_URL=http://autobuild.puredata.info/auto-build/latest
-	PD_VERSION_NAME=Pd-0.43.1-extended-macosx105-i386
-	XMLRPCDIR=./libIntegra-dependencies-OSX
+       CERTIFICATENAME="Developer ID Application: James Bullock"
 
 Type **ctrl-x** to save the file.
 
 ## Build The Application <a id="build-the-application"/>
 
-To build Integra Live navigate to IntegraLive/autobuild, and type **make release**:
+From the directory IntegraLive/IntegraLive/macosx, type:
 
-	cd <path>/<to>/IntegraLive/autobuild
 	make release
 
 This should create a directory called Integra\\ Live.app. You can now run the application by typing:
 
 	open Integra\ Live.app
+
+To make a DMG release type:
+
+        make dmg
+
+Other standard make targets can be found in the Makefile, for example: make clean, make debug etc
 
 ### Making A Debug Build
 
