@@ -95,6 +95,12 @@ introduction](http://lifehacker.com/5633909/who-needs-a-mouse-learn-to-use-the-c
 
 [Xcode](https://developer.apple.com/technologies/tools/ "https://developer.apple.com/technologies/tools/") is also required. Xcode can be installed from the Mac App Store.
 
+## Download and Install Java JDK
+
+Download the Java SE Development Kit from the following link and install it:
+
+- Java JDK: [http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html]
+
 ## Download and Install Flex SDK
 
 Download the Adobe Flex SDK from the following location and extract it to /Library/Frameworks/:
@@ -102,6 +108,12 @@ Download the Adobe Flex SDK from the following location and extract it to /Libra
 -   Adobe Flex: [http://www.adobe.com/devnet/flex/flex-sdk-download.html](http://www.adobe.com/devnet/flex/flex-sdk-download.html "http://www.adobe.com/devnet/flex/flex-sdk-download.html")
 
 Additionally, a small hack needs to made to Adobe Flex to make it work with the latest Java: See: http://stackoverflow.com/a/13302428/172218
+
+## Download and Install AIR SDK
+
+Download the Adobe AIR SDK from the following location and extract it to /Library/Frameworks/AIRSDK_Compiler:
+
+-   Adobe AIR: [http://www.adobe.com/devnet/air/air-sdk-download.html]
 
 ## Check Out Integra Git
 
