@@ -99,7 +99,7 @@ introduction](http://lifehacker.com/5633909/who-needs-a-mouse-learn-to-use-the-c
 
 Download the Java SE Development Kit from the following link and install it:
 
-- Java JDK: [http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html]
+- Java JDK: [http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html "http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html")
 
 ## Download and Install Flex SDK
 
