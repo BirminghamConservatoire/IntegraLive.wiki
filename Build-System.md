@@ -38,15 +38,17 @@ Integra Live should be deployed by means of OS-specific installers. Each OS-spec
 
 ### Things to install
 
--   Install Visual Studio 2010
--   Install the Wix Toolset v3.5
+-   Install Visual Studio (2017 or later)
+-   Install the [Windows WDK](https://developer.microsoft.com/en-us/windows/hardware/windows-driver-kit
+)
+-   Install the Wix Toolset
+-   Install the [WiX VS Extension](https://marketplace.visualstudio.com/items?itemName=RobMensching.WixToolsetVisualStudio2017Extension)
 -   Install Flash Builder 4.7
 -   Install pandoc
 	[http://johnmacfarlane.net/pandoc/installing.html](http://johnmacfarlane.net/pandoc/installing.html "http://johnmacfarlane.net/pandoc/installing.html").
-	When prompted by the installer, be sure to allow pandoc to be added to the PATH environment variable
 -   Install Java
 -   Install mingw (including msys, gcc and pthreads)
--   Patch MinGW/include/pthread.h following [https://github.com/libpd/libpd/issues/87](https://github.com/libpd/libpd/issues/87)
+-   Download the latest [pthread-win32](https://www.sourceware.org/pthreads-win32/) and install following the instructions here: http://web.cs.du.edu/~sturtevant/pthread.html
 
 ### Environment Variables
 
