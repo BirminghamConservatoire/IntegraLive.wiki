@@ -179,6 +179,14 @@ And then type:
        brew install pandoc
        brew install imagemagick
 
+## Adding support for DMG creation
+
+To build a nice DMG it is useful to use the tool DropDMG. This must be installed [with command line tools added](https://c-command.com/dropdmg/help/command-line-tool).
+
+Then a DMG can be built with:
+
+     make dropdmg
+
 ## Build The Application <a id="build-the-application"/>
 
 From the directory IntegraLive/IntegraLive/macosx, type:
