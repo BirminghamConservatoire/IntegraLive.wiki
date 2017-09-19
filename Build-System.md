@@ -183,6 +183,8 @@ And then type:
 
 To build a nice DMG it is useful to use the tool DropDMG. This must be installed [with command line tools added](https://c-command.com/dropdmg/help/command-line-tool).
 
+Once DropDMG has been installed, merge the contents of `IntegraLive/macosx/DropDMG` into `/Users/<username>/Library/Application Support/DropDMG/`
+
 Then a DMG can be built with:
 
      make dropdmg
