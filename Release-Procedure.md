@@ -81,5 +81,6 @@ The announcement text should take the form:
 >Join the community...
 >
 >    Follow us on Twitter: @integralive
+>
 >    Like us on Facebook:  http://www.facebook.com/integra.live
 
