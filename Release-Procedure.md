@@ -48,7 +48,6 @@ The [upgrade information](http://integralive.org/upgrade_information.xml) file s
 
 The software should then be announced in the following places:
 
-- On the [Integra Forum](http://integralive.org/forum)
 - On the Integra dev list
 - On the BCU Music Technology list
 - On [Twitter](http://twitter.com/integralive)
