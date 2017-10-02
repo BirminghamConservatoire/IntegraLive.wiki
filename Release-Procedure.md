@@ -82,4 +82,4 @@ The announcement text should take the form:
 >
 >    Follow us on Twitter: @integralive
 >    Like us on Facebook:  http://www.facebook.com/integra.live
->    Post on our forum: http://integralive.org/forum
+>    Check our Website: http://integra.io
