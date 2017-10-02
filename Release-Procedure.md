@@ -63,7 +63,7 @@ The announcement text should take the form:
 >
 >Integra Live supports Mac OS X 10.6 or later and Windows XP or later. It can be downloaded from the Integra Live website:
 >
->    http://www.integralive.org
+>    http://www.integra.io/integralive
 >
 >Here's what's new...
 >
@@ -82,4 +82,4 @@ The announcement text should take the form:
 >
 >    Follow us on Twitter: @integralive
 >    Like us on Facebook:  http://www.facebook.com/integra.live
->    Check our Website: http://integra.io
+
