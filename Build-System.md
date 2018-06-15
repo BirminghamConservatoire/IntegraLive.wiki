@@ -118,6 +118,7 @@ Download the Adobe AIR SDK from the following location and extract it to /Librar
 -   Adobe AIR: [http://www.adobe.com/devnet/air/air-sdk-download.html](http://www.adobe.com/devnet/air/air-sdk-download.html "http://www.adobe.com/devnet/air/air-sdk-download.html")
 
 ## Check Out Integra Git
+Open terminal and run the below code
 
 ```
 cd ~
