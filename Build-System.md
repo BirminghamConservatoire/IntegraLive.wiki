@@ -119,12 +119,10 @@ Download the Adobe AIR SDK from the following location and extract it to /Librar
 
 ## Check Out Integra Git
 
-Create a folder called IntegraLive.
-
-Open a Terminal, change directory to IntegraLive and then type the following:
-
-        cd IntegraLive
-	git clone https://github.com/BirminghamConservatoire/IntegraLive.git
+```
+cd ~
+git clone https://github.com/BirminghamConservatoire/IntegraLive.git
+```
 
 This may take a few minutes. At the end of your process, you should end up with a directory called IntegraLive containing a clone of the IntegraLive repository.
 
