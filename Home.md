@@ -17,6 +17,7 @@ at Birmingham Conservatoire in the UK.
 -   [libIntegra API Documentation](http://birminghamconservatoire.github.io/IntegraLive/api-documentation)
 -   [GUI Documentation](http://birminghamconservatoire.github.io/IntegraLive/GUI-documentation/)
 -   [Other Stuff](wiki/Other-Stuff "wiki/Other-Stuff")
+-   [Integra2 Notes](wiki/Integra2-Notes "wiki/Integra2-Notes")
 
 
 ## Git repository
